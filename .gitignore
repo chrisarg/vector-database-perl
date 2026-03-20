@@ -1,0 +1,13 @@
+# Generated / binary data files
+*.msgpack
+*.png
+
+# Generated CSV outputs (large data files)
+vector_db.csv
+vector_db_centroids_*.csv
+
+# Accidental shell-history artefacts
+cript*
+
+# IDE settings
+.vscode/
